@@ -2,7 +2,7 @@
   "name": "any_llm_platform_client",
   "package": "any-llm-platform-client",
   "version": "1.0.0",
-  "title": "مكتبة any_llm_platform_client — مكتبة any_llm_platform_client للغة APL للغة APL",
+  "title": "مكتبة any_llm_platform_client للغة APL",
   "description": "مكتبة any_llm_platform_client للغة APL. كلمات عربية للغة APL تلف حزمة any_llm_platform_client.",
   "entry": "any_llm_platform_client_funcs.py",
   "license": "PSF-2.0",
